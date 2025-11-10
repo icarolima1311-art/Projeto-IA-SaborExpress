@@ -67,5 +67,6 @@ Para executar este projeto localmente, siga os passos abaixo:
     python src/main.py
     ```
 
-## 6. Vídeo Pitch (Entregável 3)
+## 6. Vídeo Pitch
 
+https://youtu.be/XPUwXAY89Nw
